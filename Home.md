@@ -1,8 +1,8 @@
 # Selected Raw Features
-- <Feature>
-    * <Description>
+- Feature
+    * Description
 
 # Engineered Features
-- <Feature>
-    * <Description>
-    * <Creation Method>
+- Feature
+    * Description
+    * Creation Method
