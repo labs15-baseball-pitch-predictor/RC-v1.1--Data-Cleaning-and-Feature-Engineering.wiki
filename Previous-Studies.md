@@ -1,4 +1,3 @@
-## Previous Studies
 ### Predicting the Next Pitch: Ganeshapillai & Guttag, MIT Computer Science
 The Authors' position the problem as binary classification for different pitch types. The example used is fastball
 #### The authors break the feature matrix into 7 groups
