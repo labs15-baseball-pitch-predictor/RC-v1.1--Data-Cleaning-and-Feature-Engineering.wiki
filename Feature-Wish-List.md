@@ -26,3 +26,8 @@
 - Runner on 3rd (Y/N)
     * Binary value representing whether there is a runner on 3rd base at that point in a game
     * Calculate based on the raw on_3b feature
+
+## Game State
+- 
+    *
+    *
