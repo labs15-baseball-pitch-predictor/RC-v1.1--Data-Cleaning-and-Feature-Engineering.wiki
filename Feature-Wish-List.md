@@ -1,6 +1,11 @@
+##Sample Feature Group
 - Feature Name
     * Description
     * Possible Method
+- Feature Name
+    * Description
+    * Possible Method
+
 
 ## Game Performance Feature Group
 - Balls
