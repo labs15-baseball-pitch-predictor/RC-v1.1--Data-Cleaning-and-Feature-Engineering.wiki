@@ -1,4 +1,4 @@
-##Sample Feature Group
+## Sample Feature Group
 - Feature Name
     * Description
     * Possible Method
