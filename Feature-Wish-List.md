@@ -27,7 +27,29 @@
     * Binary value representing whether there is a runner on 3rd base at that point in a game
     * Calculate based on the raw on_3b feature
 
-## Game State
-- 
+## Game State Feature Group
+- Inning
     *
     *
+- Inning Top or Bottom (Binary)
+    *
+    *
+- Handedness
+    *
+    *
+-Number of Pitches Thrown
+    *
+    *
+## Prior Probability Feature Group
+- Home Team ()
+    * Given a home team N what is the probability of throwing pitch type x
+    * Pandas GroupBy
+- Batting Team
+- Count
+- Batter
+- Defense Formation 
+## Support of the Prior Feature Group
+
+## Batter Profile
+## Previous Pitch
+## Gradient Over Last 3 Pitches
